@@ -1,0 +1,6 @@
+codexion
+*.o
+*.a
+*.out
+*.d
+.DS_Store
