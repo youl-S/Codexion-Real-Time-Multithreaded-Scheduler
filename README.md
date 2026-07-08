@@ -1,4 +1,4 @@
-# Codexion — Real-Time Multithreaded Scheduler
+# Codexion
 
 Codexion is a C simulation of concurrent threads competing for a limited pool of
 shared resources under a real-time scheduling policy. It is a themed take on the
